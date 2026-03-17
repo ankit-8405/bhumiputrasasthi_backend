@@ -1,0 +1,26 @@
+{
+  "name": "bhumisathi-server",
+  "version": "1.0.0",
+  "description": "BhumiPutraSathi Backend Server",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "db:init": "node src/config/dbInit.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.2",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.11",
+    "openai": "^6.15.0",
+    "pg": "^8.16.3",
+    "socket.io": "^4.8.3"
+  }
+}
